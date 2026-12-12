@@ -1,0 +1,49 @@
+# Local tools and the clean upstream comparison checkout
+/.toolchain/
+/.venv/
+/UEWASM-upstream/
+/.vscode/
+/.idea/
+/.env
+/.env.*
+
+# Desktop packaging and upstream example media are outside the web build.
+/UEWASM/app/
+/UEWASM/build_exe.py
+/UEWASM/uewasm_gui.pyw
+/UEWASM/uewasm/assets/
+/UEWASM/README.md
+
+# Generated translations, packages, caches and diagnostics
+build/
+build-ue3/
+/build-*/
+/web/
+/data/
+target/
+*.o
+*.obj
+*.rsp
+*.cpuprofile
+*.zip
+*.log
+__pycache__/
+*.pyc
+
+# Local game data and executable files
+*.wasm
+*.exe
+*.dll
+*.pdb
+*.upk
+*.tfc
+*.goat
+*.pak
+*.bik
+*.uasset
+*.udk
+*.uncompressed
+*.bin
+Binaries/
+GoatGame/
+CookedPCConsole/

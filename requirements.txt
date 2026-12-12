@@ -1,0 +1,4 @@
+dnfile
+iced-x86>=1.21
+playwright>=1.40
+psutil>=5.9
